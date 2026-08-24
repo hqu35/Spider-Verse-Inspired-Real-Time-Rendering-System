@@ -12,8 +12,8 @@ import { GrObject } from "CS559-Framework/GrObject.js";
 import { GrWorld } from "CS559-Framework/GrWorld.js";
 import { WorldUI } from "CS559-Framework/WorldUI.js";
 import { GltfGrObject } from "CS559-Framework/loaders.js";
-import { PortalArch } from "./portal.js";
-import {Car} from "./Car.js";
+import { PortalArch } from "./PortalArch.js";
+import {Car} from "./ComicCar.js";
 
 
 // Pre-defined colors
